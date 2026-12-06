@@ -1,989 +1,272 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-
-    <!-- ========================================= -->
-    <!-- Meta -->
-    <!-- ========================================= -->
-
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>Business Registration | FlowDesk</title>
-
-    <!-- ========================================= -->
-    <!-- Google Fonts -->
-    <!-- ========================================= -->
+    <title>Create Business Account | FlowDesk</title>
+    <meta name="description" content="Set up your FlowDesk business account in three short steps.">
+    <link rel="icon" href="../images/flowdesk-logo.png">
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
-
-    <!-- ========================================= -->
-    <!-- CSS -->
-    <!-- ========================================= -->
 
     <link rel="stylesheet" href="../css/variables.css">
     <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/home.css">
+    <link rel="stylesheet" href="../css/register.css">
     <link rel="stylesheet" href="../css/responsive.css">
     <link rel="stylesheet" href="../css/animations.css">
-
-    <!-- ========================================= -->
-    <!-- Font Awesome -->
-    <!-- ========================================= -->
-
-    <link rel="stylesheet"
-          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
-
+    <link rel="stylesheet" href="../css/navbar.css">
 </head>
 
 <body>
 
-<!-- ========================================= -->
-<!-- Header -->
-<!-- ========================================= -->
-
 <header>
-
-    <nav class="navbar">
-
+    <nav class="navbar" aria-label="Main navigation">
         <a href="../index.html" class="logo">
-
-            <img src="../images/flowdesk-logo.png"
-                 alt="FlowDesk Logo"
-                 class="logo-image">
-
+            <img src="../images/flowdesk-logo.png" alt="" class="logo-image">
             <span>FlowDesk</span>
-
         </a>
 
         <ul class="nav-links">
-
-            <li><a href="#">Features</a></li>
-            <li><a href="#">Pricing</a></li>
-            <li><a href="#">About</a></li>
-            <li><a href="#">Contact</a></li>
-
+            <li><a href="../index.html#features">Features</a></li>
+            <li><a href="../index.html#how-it-works">How it works</a></li>
+            <li><a href="../index.html#industries">Who it's for</a></li>
+            <li><a href="../index.html#faq">FAQ</a></li>
         </ul>
 
-        <a href="login.html" class="btn btn-primary">
-
-            Log In
-
-        </a>
-
+        <div class="nav-buttons">
+            <a href="login.html" class="btn btn-outline">Login</a>
+            <a href="choose-account.html" class="btn btn-primary">Join now</a>
+        </div>
     </nav>
-
 </header>
 
-<!-- ========================================= -->
-<!-- Registration -->
-<!-- ========================================= -->
+<main class="business-registration">
+    <div class="shape shape1" aria-hidden="true"></div>
+    <div class="shape shape2" aria-hidden="true"></div>
+    <div class="shape shape3" aria-hidden="true"></div>
 
-<main>
+    <div class="registration-card" id="card">
 
-<section class="business-registration">
-
-<div class="registration-card">
-
-    <!-- Progress -->
-
-    <div class="registration-top">
-
-        <div>
-
-            <span class="small-heading">
-
-                Join the Flow
-
-            </span>
-
-            <h1>Create your Business Account</h1>
-
-        </div>
-
-        <div class="step-counter">
-
-            Step 1 of 3
-
-        </div>
-
-    </div>
-
-    <!-- Progress Bar -->
-
-    <div class="progress-bar">
-
-        <div class="progress-fill"></div>
-
-    </div>
-
-    <!-- Step Navigation -->
-
-    <div class="steps">
-
-        <div class="progress-step active" id="progress-1">
-
-            <span>1</span>
-
-            <p>Business Info</p>
-
-        </div>
-
-        <div class="progress-step" id="progress-2">
-
-            <span>2</span>
-
-            <p>Business Details</p>
-
-        </div>
-
-        <div class="progress-step" id="progress-3">
-
-            <span>3</span>
-
-            <p>Services</p>
-
-        </div>
-
-    </div>
-
-    <!-- ========================================= -->
-    <!-- FORM -->
-    <!-- ========================================= -->
-
-    <form id="businessRegisterForm">
-
-        <div class="form-step active" id="step-1">
-
-        <div class="form-grid">
-
-            <!-- Business Name -->
-
-            <div class="form-group">
-
-                <label>
-
-                    <i class="fa-solid fa-store"></i>
-
-                    Business Name
-
-                </label>
-
-                <input
-    id="businessName"
-    type="text"
-    placeholder="e.g. Sunset Hair Studio"
-    required>
-
+        <div class="registration-top">
+            <div>
+                <p class="small-heading">Business account</p>
+                <h1>Set up your business</h1>
             </div>
+            <span class="step-counter" id="stepCounter" aria-live="polite">Step 1 of 3</span>
+        </div>
 
-            <!-- Industry -->
+        <div class="progress-bar" aria-hidden="true"><div class="progress-fill" id="progressFill"></div></div>
 
-            <div class="form-group">
+        <div class="steps" aria-hidden="true">
+            <div class="progress-step active"><span>1</span><p>Your business</p></div>
+            <div class="progress-step"><span>2</span><p>Hours and services</p></div>
+            <div class="progress-step"><span>3</span><p>Booking settings</p></div>
+        </div>
 
-                <label>
+        <div class="form-alert" id="formAlert" role="alert" hidden></div>
 
-                    <i class="fa-solid fa-briefcase"></i>
+        <form id="registerForm" novalidate>
 
-                    Industry
+            <!-- STEP 1 -->
+            <section class="form-step active" data-step="1">
+                <div class="step-header">
+                    <h2>Tell us about you and your business</h2>
+                    <p>You'll use these details to log in and to show customers who you are.</p>
+                </div>
 
-                </label>
+                <h3 class="section-title">Your account</h3>
+                <div class="form-grid">
+                    <div class="form-group">
+                        <label for="fullName">Full name</label>
+                        <input type="text" id="fullName" autocomplete="name" placeholder="Jane Smith">
+                        <span class="error-message"></span>
+                    </div>
+                    <div class="form-group">
+                        <label for="phone">Phone number</label>
+                        <input type="tel" id="phone" autocomplete="tel" placeholder="082 123 4567">
+                        <span class="error-message"></span>
+                    </div>
+                    <div class="form-group full-width">
+                        <label for="email">Email address</label>
+                        <input type="email" id="email" autocomplete="email" placeholder="you@example.com">
+                        <span class="error-message"></span>
+                    </div>
+                    <div class="form-group">
+                        <label for="password">Password</label>
+                        <input type="password" id="password" autocomplete="new-password" placeholder="Create a password">
+                        <small class="hint">At least 8 characters, with a letter and a number.</small>
+                        <span class="error-message"></span>
+                    </div>
+                    <div class="form-group">
+                        <label for="confirmPassword">Confirm password</label>
+                        <input type="password" id="confirmPassword" autocomplete="new-password" placeholder="Repeat your password">
+                        <span class="error-message"></span>
+                    </div>
+                    <div class="checkbox full-width">
+                        <input type="checkbox" id="showPw">
+                        <label for="showPw">Show passwords</label>
+                    </div>
+                </div>
 
-                <select id="industry" required>
+                <h3 class="section-title">Your business</h3>
+                <div class="form-grid">
+                    <div class="form-group">
+                        <label for="businessName">Business name</label>
+                        <input type="text" id="businessName" autocomplete="organization" placeholder="Smith's Barbershop">
+                        <span class="error-message"></span>
+                    </div>
+                    <div class="form-group">
+                        <label for="businessType">Business type</label>
+                        <select id="businessType">
+                            <option value="">Choose a type</option>
+                            <option>Salon</option><option>Barber</option><option>Mechanic</option>
+                            <option>Tutor</option><option>Photographer</option><option>Cleaner</option>
+                            <option>Electrician</option><option>Plumber</option><option>Other</option>
+                        </select>
+                        <span class="error-message"></span>
+                    </div>
+                    <div class="form-group full-width">
+                        <label for="address">Street address</label>
+                        <input type="text" id="address" autocomplete="street-address" placeholder="12 Main Road">
+                        <span class="error-message"></span>
+                    </div>
+                    <div class="form-group">
+                        <label for="city">City or town</label>
+                        <input type="text" id="city" autocomplete="address-level2" placeholder="Riversdale">
+                        <span class="error-message"></span>
+                    </div>
+                    <div class="form-group">
+                        <label for="website">Website or social link <span class="optional">(optional)</span></label>
+                        <input type="text" id="website" placeholder="https://">
+                        <span class="error-message"></span>
+                    </div>
+                    <div class="form-group full-width">
+                        <label for="description">Short description <span class="optional">(optional)</span></label>
+                        <textarea id="description" maxlength="300" placeholder="What do you offer? Customers will see this on your profile."></textarea>
+                    </div>
+                    <div class="form-group full-width">
+                        <label for="logo">Logo <span class="optional">(optional, PNG, JPG or WebP, up to 2 MB)</span></label>
+                        <div class="logo-row">
+                            <img id="logoPreview" alt="Logo preview" hidden>
+                            <input type="file" id="logo" accept="image/png,image/jpeg,image/webp">
+                        </div>
+                        <span class="error-message"></span>
+                    </div>
+                </div>
+            </section>
 
-                    <option value="">Select Industry</option>
+            <!-- STEP 2 -->
+            <section class="form-step" data-step="2">
+                <div class="step-header">
+                    <h2>When are you open, and what do you offer?</h2>
+                    <p>Customers can only book inside your opening hours. You can change all of this later.</p>
+                </div>
 
-                    <option>Hair Salon</option>
+                <h3 class="section-title">Business hours</h3>
+                <div class="day-head" aria-hidden="true"><span>Day</span><span>Opens</span><span>Closes</span></div>
+                <div class="business-hours" id="hours"></div>
+                <span class="error-message" id="hoursError"></span>
 
-                    <option>Barbershop</option>
+                <h3 class="section-title">Services</h3>
+                <div class="service-list" id="services"></div>
+                <span class="error-message" id="servicesError"></span>
+                <button type="button" class="btn btn-outline add-service-btn" id="addService">
+                    <i data-lucide="plus" aria-hidden="true"></i> Add a service
+                </button>
+            </section>
 
-                    <option>Beauty Salon</option>
+            <!-- STEP 3 -->
+            <section class="form-step" data-step="3">
+                <div class="step-header">
+                    <h2>How should bookings work?</h2>
+                    <p>Pick sensible defaults now. You can adjust them from your dashboard any time.</p>
+                </div>
 
-                    <option>Spa</option>
+                <h3 class="section-title">New bookings</h3>
+                <div class="settings-grid">
+                    <label class="setting-item"><input type="radio" name="approval" value="AUTO" checked> Confirm bookings automatically</label>
+                    <label class="setting-item"><input type="radio" name="approval" value="MANUAL"> I approve each booking myself</label>
+                </div>
 
-                    <option>Gym</option>
+                <h3 class="section-title">Notifications</h3>
+                <div class="settings-grid">
+                    <label class="setting-item"><input type="checkbox" id="emailConfirm" checked> Email customers a confirmation</label>
+                    <label class="setting-item"><input type="checkbox" id="reminders" checked> Send appointment reminders</label>
+                    <label class="setting-item"><input type="checkbox" id="notifyMe" checked> Email me about new bookings</label>
+                </div>
 
-                    <option>Photographer</option>
+                <h3 class="section-title">Appointment rules</h3>
+                <div class="form-grid">
+                    <div class="form-group">
+                        <label for="slot">Time slot length</label>
+                        <select id="slot"><option value="15">15 minutes</option><option value="30" selected>30 minutes</option><option value="45">45 minutes</option><option value="60">1 hour</option></select>
+                    </div>
+                    <div class="form-group">
+                        <label for="notice">Minimum notice for a booking</label>
+                        <select id="notice"><option value="0">None</option><option value="1">1 hour</option><option value="2" selected>2 hours</option><option value="4">4 hours</option><option value="24">1 day</option></select>
+                    </div>
+                    <div class="form-group">
+                        <label for="cancel">Free cancellation until</label>
+                        <select id="cancel"><option value="1">1 hour before</option><option value="6">6 hours before</option><option value="12">12 hours before</option><option value="24" selected>24 hours before</option><option value="48">48 hours before</option></select>
+                    </div>
+                    <div class="form-group">
+                        <label for="advance">Customers can book up to</label>
+                        <select id="advance"><option value="7">1 week ahead</option><option value="14">2 weeks ahead</option><option value="30" selected>1 month ahead</option><option value="90">3 months ahead</option></select>
+                    </div>
+                </div>
 
-                    <option>Mechanic</option>
+                <div class="checkbox terms">
+                    <input type="checkbox" id="terms">
+                    <label for="terms">I agree to the <a href="#">Terms</a> and <a href="#">Privacy Policy</a>.</label>
+                </div>
+                <span class="error-message" id="termsError"></span>
+            </section>
 
-                    <option>Cleaning Services</option>
-
-                    <option>Pet Grooming</option>
-
-                    <option>Tutoring</option>
-
-                    <option>Medical Practice</option>
-
-                    <option>Other</option>
-
-                </select>
-
+            <div class="registration-buttons">
+                <button type="button" class="back-link" id="backBtn">Back to account types</button>
+                <button type="submit" class="btn btn-primary" id="nextBtn">
+                    <span id="nextLabel">Continue</span>
+                    <i data-lucide="arrow-right" aria-hidden="true"></i>
+                </button>
             </div>
+        </form>
 
-            <!-- Owner -->
-
-            <div class="form-group full-width">
-
-                <label>
-
-                    <i class="fa-solid fa-user"></i>
-
-                    Owner Full Name
-
-                </label>
-
-                <input
-    id="ownerName"
-    type="text"
-    placeholder="John Smith"
-    required>
-
-            </div>
-
-            <!-- Email -->
-
-            <div class="form-group">
-
-                <label>
-
-                    <i class="fa-solid fa-envelope"></i>
-
-                    Business Email
-
-                </label>
-
-                <input
-    id="businessEmail"
-    type="email"
-    placeholder="hello@business.com"
-    required>
-
-            </div>
-
-            <!-- Phone -->
-
-            <div class="form-group">
-
-                <label>
-
-                    <i class="fa-solid fa-phone"></i>
-
-                    Phone Number
-
-                </label>
-
-                <input
-    id="phoneNumber"
-    type="tel"
-    placeholder="+27 82 123 4567"
-    required>
-
-            </div>
-
-            <!-- Password -->
-
-            <div class="form-group">
-
-                <label>
-
-                    <i class="fa-solid fa-lock"></i>
-
-                    Password
-
-                </label>
-
-                <input
-    id="password"
-    type="password"
-    placeholder="Create password"
-    required>
-
-            </div>
-
-            <!-- Confirm -->
-
-            <div class="form-group">
-
-                <label>
-
-                    <i class="fa-solid fa-lock"></i>
-
-                    Confirm Password
-
-                </label>
-<input
-    id="confirmPassword"
-    type="password"
-    placeholder="Confirm password"
-    required>
-
-            </div>
-
-        </div>
-
-        <!-- Terms -->
-
-        <div class="checkbox">
-
-            <input
-    id="terms"
-    type="checkbox"
-    required>
-
-            <label>
-
-                I agree to the Terms & Conditions and Privacy Policy.
-
-            </label>
-
-        </div>
-
-        <!-- Buttons -->
-
-        <div class="registration-buttons">
-
-            <a href="../index.html" class="back-link">
-
-                ← Back
-
-            </a>
-
-            <button type="button"
-        class="btn btn-primary next-btn"
-        data-next="2">
-
-    Continue
-
-</button>
-
-        </div>
-        </div>
-
-        <!-- ========================================= -->
-<!-- STEP 2 -->
-<!-- ========================================= -->
-
-<div class="form-step" id="step-2">
-
-    <div class="step-header">
-
-        <h2>Business Details</h2>
-
-        <p>
-            Tell us a little more about your business so customers can find you.
-        </p>
-
+        <p class="join-text">Already have an account? <a href="login.html"><strong>Log in</strong></a></p>
     </div>
-
-    <div class="form-grid">
-
-        <!-- Business Logo -->
-
-        <div class="form-group full-width">
-
-            <label>
-
-                <i class="fa-solid fa-image"></i>
-
-                Business Logo (Optional)
-
-            </label>
-
-            <input
-                    type="file"
-                    accept="image/*">
-
-        </div>
-
-        <!-- Description -->
-
-        <div class="form-group full-width">
-
-            <label>
-
-                <i class="fa-solid fa-align-left"></i>
-
-                Business Description
-
-            </label>
-
-            <textarea
-                    rows="5"
-                    placeholder="Tell customers about your business..."></textarea>
-
-        </div>
-
-        <!-- Address -->
-
-        <div class="form-group full-width">
-
-            <label>
-
-                <i class="fa-solid fa-location-dot"></i>
-
-                Street Address
-
-            </label>
-
-            <input
-    id="streetAddress"
-    type="text"
-    placeholder="123 Main Street"
-    required>
-
-        </div>
-
-        <!-- City -->
-
-        <div class="form-group">
-
-            <label>
-
-                <i class="fa-solid fa-city"></i>
-
-                City
-
-            </label>
-
-            <input
-    id="city"
-    type="text"
-    placeholder="Cape Town"
-    required>
-
-        </div>
-
-        <!-- Province -->
-
-        <div class="form-group">
-
-            <label>
-
-                <i class="fa-solid fa-map"></i>
-
-                Province
-
-            </label>
-
-            <select id="province" required>
-
-                <option value="">Select Province</option>
-
-                <option>Eastern Cape</option>
-
-                <option>Free State</option>
-
-                <option>Gauteng</option>
-
-                <option>KwaZulu-Natal</option>
-
-                <option>Limpopo</option>
-
-                <option>Mpumalanga</option>
-
-                <option>North West</option>
-
-                <option>Northern Cape</option>
-
-                <option>Western Cape</option>
-
-            </select>
-
-        </div>
-
-        <!-- Postal Code -->
-
-        <div class="form-group">
-
-            <label>
-
-                <i class="fa-solid fa-mailbox"></i>
-
-                Postal Code
-
-            </label>
-
-            <input
-    id="postalCode"
-    type="text"
-    placeholder="8001"
-    required>
-
-        </div>
-
-        <!-- Country -->
-
-        <div class="form-group">
-
-            <label>
-
-                <i class="fa-solid fa-earth-africa"></i>
-
-                Country
-
-            </label>
-
-            <select id="country" required>
-
-                <option>South Africa</option>
-
-            </select>
-
-        </div>
-
-        <!-- Website -->
-
-        <div class="form-group full-width">
-
-            <label>
-
-                <i class="fa-solid fa-globe"></i>
-
-                Website (Optional)
-
-            </label>
-
-            <input
-                    type="url"
-                    placeholder="https://www.yourbusiness.co.za">
-
-        </div>
-
-    </div>
-
-    <!-- Business Hours -->
-
-    <h3 class="section-title">
-
-        Business Hours
-
-    </h3>
-
-    <div class="business-hours">
-
-        <div class="day-row">
-
-            <span>Monday</span>
-
-            <input type="time">
-
-            <input type="time">
-
-        </div>
-
-        <div class="day-row">
-
-            <span>Tuesday</span>
-
-            <input type="time">
-
-            <input type="time">
-
-        </div>
-
-        <div class="day-row">
-
-            <span>Wednesday</span>
-
-            <input type="time">
-
-            <input type="time">
-
-        </div>
-
-        <div class="day-row">
-
-            <span>Thursday</span>
-
-            <input type="time">
-
-            <input type="time">
-
-        </div>
-
-        <div class="day-row">
-
-            <span>Friday</span>
-
-            <input type="time">
-
-            <input type="time">
-
-        </div>
-
-        <div class="day-row">
-
-            <span>Saturday</span>
-
-            <input type="time">
-
-            <input type="time">
-
-        </div>
-
-        <div class="day-row">
-
-            <span>Sunday</span>
-
-            <input type="time">
-
-            <input type="time">
-
-        </div>
-
-    </div>
-
-    <!-- Navigation -->
-
-    <div class="registration-buttons">
-
-        <button type="button"
-        class="btn btn-secondary prev-btn"
-        data-prev="1">
-
-    Back
-
-</button>
-
-<button type="button"
-        class="btn btn-primary next-btn"
-        data-next="3">
-
-    Continue
-
-</button>
-
-    </div>
-
-</div>
-
-<!-- ========================================= -->
-<!-- STEP 3 -->
-<!-- ========================================= -->
-
-<div class="form-step" id="step-3">
-
-    <div class="step-header">
-
-        <h2>Services & Preferences</h2>
-
-        <p>
-
-            Add your first service and choose how customers can book with you.
-
-        </p>
-
-    </div>
-
-    <!-- ========================================= -->
-    <!-- FIRST SERVICE -->
-    <!-- ========================================= -->
-
-    <h3 class="section-title">
-
-        First Service
-
-    </h3>
-
-    <div class="form-grid">
-
-        <!-- Service Name -->
-
-        <div class="form-group">
-
-            <label>
-
-                <i class="fa-solid fa-scissors"></i>
-
-                Service Name
-
-            </label>
-
-            <input
-    id="serviceName"
-    type="text"
-    placeholder="Haircut">
-
-        </div>
-
-        <!-- Category -->
-
-        <div class="form-group">
-
-            <label>
-
-                <i class="fa-solid fa-layer-group"></i>
-
-                Category
-
-            </label>
-
-            <input
-    id="serviceCategory"
-    type="text"
-    placeholder="Hair">
-
-        </div>
-
-        <!-- Duration -->
-
-        <div class="form-group">
-
-            <label>
-
-                <i class="fa-solid fa-clock"></i>
-
-                Duration
-
-            </label>
-
-            <select id="serviceDuration">
-
-    <option value="">Select Duration</option>
-    <option>15 Minutes</option>
-    <option>30 Minutes</option>
-    <option>45 Minutes</option>
-    <option>60 Minutes</option>
-    <option>90 Minutes</option>
-    <option>120 Minutes</option>
-
-</select>
-        </div>
-
-        <!-- Price -->
-
-        <div class="form-group">
-
-            <label>
-
-                <i class="fa-solid fa-coins"></i>
-
-                Price
-
-            </label>
-
-            <input
-    id="servicePrice"
-    type="number"
-    min="1"
-    placeholder="250">
-
-        </div>
-
-    </div>
-
-    <!-- Add More -->
-
-    <button
-        type="button"
-        class="btn btn-outline add-service-btn">
-
-        <i class="fa-solid fa-plus"></i>
-
-        Add Another Service
-
-    </button>
-
-    <!-- ========================================= -->
-    <!-- BOOKING SETTINGS -->
-    <!-- ========================================= -->
-
-    <h3 class="section-title">
-
-        Booking Preferences
-
-    </h3>
-
-    <div class="settings-grid">
-
-        <label class="setting-item">
-
-            <input type="checkbox" checked>
-
-            Customers can book online
-
-        </label>
-
-        <label class="setting-item">
-
-            <input type="checkbox" checked>
-
-            Customers can cancel bookings
-
-        </label>
-
-        <label class="setting-item">
-
-            <input type="checkbox">
-
-            Require booking approval
-
-        </label>
-
-        <label class="setting-item">
-
-            <input type="checkbox" checked>
-
-            Send email reminders
-
-        </label>
-
-        <label class="setting-item">
-
-            <input type="checkbox">
-
-            Send SMS reminders
-
-        </label>
-
-    </div>
-
-    <!-- ========================================= -->
-    <!-- TIME SLOT -->
-    <!-- ========================================= -->
-
-    <h3 class="section-title">
-
-        Appointment Settings
-
-    </h3>
-
-    <div class="form-grid">
-
-        <div class="form-group">
-
-            <label>
-
-                <i class="fa-solid fa-calendar-days"></i>
-
-                Default Appointment Length
-
-            </label>
-
-            <select>
-
-                <option>15 Minutes</option>
-                <option selected>30 Minutes</option>
-                <option>45 Minutes</option>
-                <option>60 Minutes</option>
-
-            </select>
-
-        </div>
-
-        <div class="form-group">
-
-            <label>
-
-                <i class="fa-solid fa-money-bill-wave"></i>
-
-                Currency
-
-            </label>
-
-            <select>
-
-                <option selected>South African Rand (ZAR)</option>
-
-            </select>
-
-        </div>
-
-    </div>
-
-    <!-- ========================================= -->
-    <!-- FINISH -->
-    <!-- ========================================= -->
-
-    <div class="registration-buttons">
-
-        <button type="button"
-        class="btn btn-secondary prev-btn"
-        data-prev="2">
-
-    Back
-
-</button>
-
-        <button type="submit" class="btn btn-primary">
-
-    Finish Registration
-
-</button>
-
-    </div>
-
-</div>
-
-    </form>
-
-</div>
-
-<!-- Bottom Text -->
-
-<div class="join-text">
-
-    <p>
-
-        🚀 Join <strong>2,400+</strong> businesses already growing with FlowDesk.
-
-    </p>
-
-</div>
-
-</section>
-
 </main>
 
-<!-- ========================================= -->
-<!-- Footer -->
-<!-- ========================================= -->
+<div id="site-footer" data-root="../"></div>
 
-<footer>
-
-    <div class="footer-left">
-
-        <div class="logo">
-
-            <img src="../images/flowdesk-logo.png"
-                 alt="FlowDesk Logo"
-                 class="logo-image">
-
-            <span>FlowDesk</span>
-
+<template id="serviceTpl">
+    <div class="service-row">
+        <div class="form-group">
+            <label>Service name</label>
+            <input type="text" class="svc-name" maxlength="60" placeholder="e.g. Men's haircut">
         </div>
-
-        <p>
-
-            Making business management simple and enjoyable.
-
-        </p>
-
+        <div class="form-group">
+            <label>Duration</label>
+            <select class="svc-duration">
+                <option value="15">15 min</option><option value="30" selected>30 min</option><option value="45">45 min</option>
+                <option value="60">1 hr</option><option value="90">1 hr 30 min</option><option value="120">2 hr</option><option value="180">3 hr</option>
+            </select>
+        </div>
+        <div class="form-group">
+            <label>Price (R)</label>
+            <input type="number" class="svc-price" min="0" step="0.01" inputmode="decimal" placeholder="0.00">
+        </div>
+        <button type="button" class="remove-service" aria-label="Remove this service"><i data-lucide="trash-2" aria-hidden="true"></i></button>
     </div>
+</template>
 
-    <div class="footer-links">
-
-        <a href="#">Privacy</a>
-        <a href="#">Terms</a>
-        <a href="#">Support</a>
-        <a href="#">Contact</a>
-
-    </div>
-
-    <div class="footer-right">
-
-        © 2026 FlowDesk
-
-    </div>
-
-</footer>
-
-<script src="../js/register.js"></script>
+<script src="../js/layout.js"></script>
+<script defer src="https://unpkg.com/lucide@0.469.0"></script>
+<script>
+    window.addEventListener('DOMContentLoaded', function () { if (window.lucide) lucide.createIcons(); });
+</script>
+<script src="../js/business-register.js"></script>
 
 </body>
-
 </html>

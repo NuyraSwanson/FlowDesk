@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Log in | FlowDesk</title>
+    <meta name="description" content="Log in to your FlowDesk account.">
+    <link rel="icon" href="../images/flowdesk-logo.png">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="../css/variables.css">
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/home.css">
+    <link rel="stylesheet" href="../css/login.css">
+    <link rel="stylesheet" href="../css/responsive.css">
+    <link rel="stylesheet" href="../css/animations.css">
+</head>
+
+<body>
+
+<header>
+    <nav class="navbar" aria-label="Main navigation">
+        <a href="index.html" class="logo">
+            <img src="images/flowdesk-logo.png" alt="" class="logo-image">
+            <span>FlowDesk</span>
+        </a>
+
+        <ul class="nav-links">
+            <li><a href="#features">Features</a></li>
+            <li><a href="#how-it-works">How it works</a></li>
+            <li><a href="#industries">Who it's for</a></li>
+            <li><a href="#faq">FAQ</a></li>
+        </ul>
+
+        <div class="nav-buttons">
+            <a href="pages/login.html" class="btn btn-outline">Login</a>
+            <a href="pages/choose-account.html" class="btn btn-primary">Join now</a>
+        </div>
+    </nav>
+</header>
+
+<main class="auth-page">
+
+    <!-- Form side -->
+    <section class="auth-main">
+        <div class="shape shape1" aria-hidden="true"></div>
+        <div class="shape shape3" aria-hidden="true"></div>
+
+        <div class="auth-card">
+            <h1>Welcome back</h1>
+            <p class="auth-sub">Log in to your FlowDesk account.</p>
+
+            <div class="form-alert" id="formAlert" role="alert" hidden></div>
+
+            <form id="loginForm" novalidate>
+
+                <div class="form-group">
+                    <label for="email">Email address</label>
+                    <div class="input-wrap">
+                        <i data-lucide="mail" class="lead" aria-hidden="true"></i>
+                        <input type="email" id="email" name="email" placeholder="you@example.com" autocomplete="email" required>
+                    </div>
+                    <span class="error-message" id="emailError"></span>
+                </div>
+
+                <div class="form-group">
+                    <label for="password">Password</label>
+                    <div class="input-wrap">
+                        <i data-lucide="lock" class="lead" aria-hidden="true"></i>
+                        <input type="password" id="password" name="password" placeholder="Enter your password" autocomplete="current-password" required>
+                        <button type="button" class="toggle-pw" id="togglePw" aria-label="Show password" aria-pressed="false">
+                            <i data-lucide="eye" aria-hidden="true"></i>
+                        </button>
+                    </div>
+                    <span class="error-message" id="passwordError"></span>
+                </div>
+
+                <div class="auth-row">
+                    <div class="checkbox">
+                        <input type="checkbox" id="remember" name="remember">
+                        <label for="remember">Keep me logged in</label>
+                    </div>
+                    <a href="forgot-password.html" class="auth-link">Forgot password?</a>
+                </div>
+
+                <button type="submit" class="auth-submit" id="submitBtn">
+                    <span class="btn-label">Log in</span>
+                    <span class="spinner" aria-hidden="true"></span>
+                </button>
+            </form>
+
+            <p class="auth-switch">New to FlowDesk? <a href="choose-account.html">Create an account</a></p>
+        </div>
+    </section>
+
+    <!-- Brand side -->
+    <aside class="auth-side" aria-hidden="true">
+        <div class="side-inner">
+            <h2>Your day, at a glance.</h2>
+            <p>Bookings, customers and staff are waiting for you on your dashboard.</p>
+
+            <div class="side-cards">
+                <div class="side-card sc1">
+                    <i data-lucide="calendar-check"></i>
+                    <div><b>12 bookings today</b><span>3 waiting for approval</span></div>
+                </div>
+                <div class="side-card sc2">
+                    <i data-lucide="trending-up"></i>
+                    <div><b>R4,850 this week</b><span>Revenue overview</span></div>
+                </div>
+                <div class="side-card sc3">
+                    <i data-lucide="bell-ring"></i>
+                    <div><b>Reminders sent</b><span>Automatically by email</span></div>
+                </div>
+            </div>
+        </div>
+    </aside>
+
+</main>
+
+<footer>
+    <div class="footer-left">
+        <div class="logo">
+            <img src="images/flowdesk-logo.png" alt="" class="logo-image">
+            <span>FlowDesk</span>
+        </div>
+        <p>Making business management simple, modern and enjoyable.</p>
+    </div>
+
+    <div class="footer-links">
+        <a href="#">Privacy</a>
+        <a href="#">Terms</a>
+        <a href="#">Support</a>
+        <a href="#">Contact</a>
+    </div>
+
+    <div class="footer-right">&copy; 2026 FlowDesk. All rights reserved.</div>
+</footer>
+
+<script defer src="https://unpkg.com/lucide@0.469.0"></script>
+<script>
+    window.addEventListener('DOMContentLoaded', function () {
+        if (window.lucide) lucide.createIcons();
+    });
+</script>
+<script src="../js/login.js"></script>
+
+</body>
+</html>

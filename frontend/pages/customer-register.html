@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create Customer Account | FlowDesk</title>
+    <meta name="description" content="Create a free FlowDesk customer account to book and manage appointments.">
+    <link rel="icon" href="../images/flowdesk-logo.png">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="../css/variables.css">
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/home.css">
+    <link rel="stylesheet" href="../css/login.css">
+    <link rel="stylesheet" href="../css/customer-register.css">
+    <link rel="stylesheet" href="../css/responsive.css">
+    <link rel="stylesheet" href="../css/animations.css">
+    <link rel="stylesheet" href="../css/navbar.css">
+</head>
+
+<body>
+
+<header>
+    <nav class="navbar" aria-label="Main navigation">
+        <a href="../index.html" class="logo">
+            <img src="../images/flowdesk-logo.png" alt="" class="logo-image">
+            <span>FlowDesk</span>
+        </a>
+
+        <ul class="nav-links">
+            <li><a href="../index.html#features">Features</a></li>
+            <li><a href="../index.html#how-it-works">How it works</a></li>
+            <li><a href="../index.html#industries">Who it's for</a></li>
+            <li><a href="../index.html#faq">FAQ</a></li>
+        </ul>
+
+        <div class="nav-buttons">
+            <a href="login.html" class="btn btn-outline">Login</a>
+            <a href="choose-account.html" class="btn btn-primary">Join now</a>
+        </div>
+    </nav>
+</header>
+
+<main class="auth-page">
+
+    <!-- Form side -->
+    <section class="auth-main">
+        <div class="shape shape1" aria-hidden="true"></div>
+        <div class="shape shape3" aria-hidden="true"></div>
+
+        <div class="auth-card">
+            <h1>Create your account</h1>
+            <p class="auth-sub">Book appointments and keep track of them in one place.</p>
+
+            <div class="form-alert" id="formAlert" role="alert" hidden></div>
+
+            <form id="registerForm" novalidate>
+
+                <div class="form-group">
+                    <label for="fullName">Full name</label>
+                    <input type="text" id="fullName" autocomplete="name" placeholder="Jane Smith">
+                    <span class="error-message"></span>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email address</label>
+                    <input type="email" id="email" autocomplete="email" placeholder="you@example.com">
+                    <span class="error-message"></span>
+                </div>
+
+                <div class="form-group">
+                    <label for="phone">Phone number</label>
+                    <input type="tel" id="phone" autocomplete="tel" placeholder="082 123 4567">
+                    <small class="hint">Businesses may use this to contact you about a booking.</small>
+                    <span class="error-message"></span>
+                </div>
+
+                <div class="form-group">
+                    <label for="password">Password</label>
+                    <input type="password" id="password" autocomplete="new-password" placeholder="Create a password">
+                    <small class="hint">At least 8 characters, with a letter and a number.</small>
+                    <span class="error-message"></span>
+                </div>
+
+                <div class="form-group">
+                    <label for="confirmPassword">Confirm password</label>
+                    <input type="password" id="confirmPassword" autocomplete="new-password" placeholder="Repeat your password">
+                    <span class="error-message"></span>
+                </div>
+
+                <div class="checkbox">
+                    <input type="checkbox" id="showPw">
+                    <label for="showPw">Show passwords</label>
+                </div>
+
+                <div class="checkbox">
+                    <input type="checkbox" id="marketing">
+                    <label for="marketing">Send me occasional news from FlowDesk <span class="optional">(optional)</span></label>
+                </div>
+
+                <div class="form-group terms">
+                    <div class="checkbox">
+                        <input type="checkbox" id="terms">
+                        <label for="terms">I agree to the <a href="#">Terms</a> and <a href="#">Privacy Policy</a>.</label>
+                    </div>
+                    <span class="error-message" id="termsError"></span>
+                </div>
+
+                <button type="submit" class="auth-submit" id="submitBtn">
+                    <span class="btn-label">Create account</span>
+                    <span class="spinner" aria-hidden="true"></span>
+                </button>
+            </form>
+
+            <p class="auth-switch">Already have an account? <a href="login.html">Log in</a></p>
+            <p class="auth-switch alt">Own a business? <a href="business-register.html">Create a business account</a></p>
+        </div>
+    </section>
+
+    <!-- Brand side -->
+    <aside class="auth-side" aria-hidden="true">
+        <div class="side-inner">
+            <h2>Book in a few taps.</h2>
+            <p>Find a time that suits you, get a confirmation and never forget an appointment.</p>
+
+            <div class="side-cards">
+                <div class="side-card sc1">
+                    <i data-lucide="calendar-check"></i>
+                    <div><b>Haircut, Saturday 10:00</b><span>Confirmed</span></div>
+                </div>
+                <div class="side-card sc2">
+                    <i data-lucide="bell-ring"></i>
+                    <div><b>Reminder sent</b><span>Your appointment is tomorrow</span></div>
+                </div>
+                <div class="side-card sc3">
+                    <i data-lucide="refresh-cw"></i>
+                    <div><b>Plans changed?</b><span>Reschedule in a few taps</span></div>
+                </div>
+            </div>
+        </div>
+    </aside>
+
+</main>
+
+<div id="site-footer" data-root="../"></div>
+
+<script src="../js/layout.js"></script>
+<script defer src="https://unpkg.com/lucide@0.469.0"></script>
+<script>
+    window.addEventListener('DOMContentLoaded', function () { if (window.lucide) lucide.createIcons(); });
+</script>
+<script src="../js/customer-register.js"></script>
+
+</body>
+</html>

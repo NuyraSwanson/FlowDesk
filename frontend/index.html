@@ -1,288 +1,296 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-
-    <!-- ========================================= -->
-    <!-- Meta Data -->
-    <!-- ========================================= -->
-
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
     <title>FlowDesk | Run your business from one dashboard</title>
-
-    <!-- ========================================= -->
-    <!-- Google Font -->
-    <!-- ========================================= -->
+    <meta name="description" content="FlowDesk helps service businesses manage bookings, customers, staff and services from one simple dashboard.">
+    <meta property="og:title" content="FlowDesk | Run your business from one dashboard">
+    <meta property="og:description" content="Bookings, customers, staff and services in one place.">
+    <link rel="icon" href="images/flowdesk-logo.png">
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
 
-    <!-- ========================================= -->
-    <!-- CSS -->
-    <!-- ========================================= -->
-<link rel="stylesheet" href="css/variables.css">
-<link rel="stylesheet" href="css/style.css">
-<link rel="stylesheet" href="css/responsive.css">
-<link rel="stylesheet" href="css/animations.css">
-
+    <link rel="stylesheet" href="css/variables.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/home.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="css/animations.css">
+<script>document.documentElement.classList.add("js")</script>
 </head>
 
 <body>
 
-<!-- ===================================================== -->
-<!-- Header -->
-<!-- ===================================================== -->
-
 <header>
-
-    <nav class="navbar">
-
-        
+    <nav class="navbar" aria-label="Main navigation">
         <a href="index.html" class="logo">
-
-    <img
-        src="images/flowdesk-logo.png"
-        alt="FlowDesk Logo"
-        class="logo-image"
-    >
-
-    <span>FlowDesk</span>
-
-</a>
+            <img src="images/flowdesk-logo.png" alt="" class="logo-image">
+            <span>FlowDesk</span>
+        </a>
 
         <ul class="nav-links">
-
-            <li><a href="#">Features</a></li>
-            <li><a href="#">Pricing</a></li>
-            <li><a href="#">About</a></li>
-            <li><a href="#">Contact</a></li>
-
+            <li><a href="#features">Features</a></li>
+            <li><a href="#how-it-works">How it works</a></li>
+            <li><a href="#industries">Who it's for</a></li>
+            <li><a href="#faq">FAQ</a></li>
         </ul>
 
         <div class="nav-buttons">
-
-            <a href="#" class="btn btn-outline">
-                Login
-            </a>
-
-           <a href="pages/choose-account.html" class="btn btn-primary">
-    Join Now
-</a>
-
+            <a href="pages/login.html" class="btn btn-outline">Login</a>
+            <a href="pages/choose-account.html" class="btn btn-primary">Join now</a>
         </div>
-
     </nav>
-
 </header>
-
-<!-- ===================================================== -->
-<!-- Hero Section -->
-<!-- ===================================================== -->
 
 <main>
 
+<!-- Hero -->
 <section class="hero">
+    <div class="shape shape1" aria-hidden="true"></div>
+    <div class="shape shape2" aria-hidden="true"></div>
+    <div class="shape shape3" aria-hidden="true"></div>
+    <div class="shape shape4" aria-hidden="true"></div>
 
-    <div class="shape shape1"></div>
-<div class="shape shape2"></div>
-<div class="shape shape3"></div>
-<div class="shape shape4"></div>
-
-    <div class="hero-content">
-
-        <span class="hero-badge">
-
-            <i data-lucide="sparkles"></i>
-
-            Business Management Platform
-
-        </span>
-
-        <h1>
-
-            Run your business
-            <br>
-            from one dashboard.
-
-        </h1>
-
-        <p>
-
-            Manage bookings, staff, customers and reports
-            in one modern platform built for growing
-            businesses.
-
-        </p>
-
-        <div class="portal-cards">
-
-            <!-- ==================== -->
-            <!-- Admin -->
-            <!-- ==================== -->
-
-            <article class="portal-card admin">
-
-                <div class="portal-icon">
-
-                    <i data-lucide="shield-check"></i>
-
-                </div>
-
-                <h3>Admin Portal</h3>
-
-                <p>
-
-                    Platform management,
-                    analytics and settings.
-
-                </p>
-
-                <a href="#" class="portal-button">
-
-                    Continue
-
-                    <i data-lucide="arrow-right"></i>
-
-                </a>
-
-            </article>
-
-            <!-- ==================== -->
-            <!-- Business -->
-            <!-- ==================== -->
-
-            <article class="portal-card business">
-
-                <div class="portal-icon">
-
-                    <i data-lucide="store"></i>
-
-                </div>
-
-                <h3>Business Portal</h3>
-
-                <p>
-
-                    Manage bookings,
-                    employees and services.
-
-                </p>
-
-                <a href="#" class="portal-button">
-
-                    Continue
-
-                    <i data-lucide="arrow-right"></i>
-
-                </a>
-
-            </article>
-
-            <!-- ==================== -->
-            <!-- Customer -->
-            <!-- ==================== -->
-
-            <article class="portal-card customer">
-
-                <div class="portal-icon">
-
-                    <i data-lucide="user-round"></i>
-
-                </div>
-
-                <h3>Customer Portal</h3>
-
-                <p>
-
-                    Book appointments
-                    and manage your profile.
-
-                </p>
-
-                <a href="#" class="portal-button">
-
-                    Continue
-
-                    <i data-lucide="arrow-right"></i>
-
-                </a>
-
-            </article>
-
+    <div class="hero-content hero-grid">
+        <div class="hero-text">
+            <span class="hero-badge"><i data-lucide="sparkles" aria-hidden="true"></i> Built for service businesses</span>
+            <h1>Run your business<br>from one dashboard.</h1>
+            <p>Take bookings, manage customers and staff, and see how your business is doing. No more spreadsheets, paper diaries or scattered messages.</p>
+            <div class="hero-actions">
+                <a href="pages/choose-account.html" class="btn btn-primary btn-lg">Create your account</a>
+                <a href="#how-it-works" class="btn btn-outline btn-lg">See how it works</a>
+            </div>
+            <p class="hero-note">Customers can book too. Pick "Customer" when you sign up.</p>
         </div>
 
+        <div class="mock" aria-hidden="true">
+            <div class="mock-bar"><i></i><i></i><i></i></div>
+            <div class="mock-body">
+                <div class="mock-stats">
+                    <div class="m-stat"><small>Today</small><b>12</b><span>bookings</span></div>
+                    <div class="m-stat"><small>This week</small><b>R4,850</b><span>revenue</span></div>
+                </div>
+                <div class="mock-chart">
+                    <i style="--h:40%;--n:1"></i><i style="--h:65%;--n:2"></i><i style="--h:50%;--n:3"></i><i style="--h:85%;--n:4"></i><i style="--h:60%;--n:5"></i><i style="--h:95%;--n:6"></i><i style="--h:70%;--n:7"></i>
+                </div>
+                <ul class="mock-list">
+                    <li><span class="dot" style="background:#4F46E5"></span>09:00 Haircut<em>Confirmed</em></li>
+                    <li><span class="dot" style="background:#EC4899"></span>10:30 Colour<em>Confirmed</em></li>
+                    <li><span class="dot" style="background:#F59E0B"></span>13:00 Beard trim<em class="wait">Pending</em></li>
+                </ul>
+            </div>
+            <div class="float-card fc1"><i data-lucide="check-circle-2"></i> New booking</div>
+            <div class="float-card fc2"><i data-lucide="bell-ring"></i> Reminder sent</div>
+        </div>
     </div>
+</section>
 
+<section class="stat-strip">
+    <div class="stat"><i data-lucide="calendar-clock" aria-hidden="true"></i><b>24/7</b><span>Online booking</span></div>
+    <div class="stat"><i data-lucide="layout-dashboard" aria-hidden="true"></i><b>1</b><span>Dashboard for everything</span></div>
+    <div class="stat"><i data-lucide="mail-check" aria-hidden="true"></i><b>Auto</b><span>Email reminders</span></div>
+    <div class="stat"><i data-lucide="users-round" aria-hidden="true"></i><b>Staff</b><span>Roles and working hours</span></div>
+</section>
+
+<!-- Features -->
+<section class="home-section" id="features">
+    <div class="home-wrap">
+        <div class="home-head">
+            <h2>Everything your business needs day to day</h2>
+            <p>One place for the work you currently do across five different tools.</p>
+        </div>
+
+        <div class="feature-grid">
+            <article class="feature wide solid-indigo">
+                <div class="feature-icon indigo"><i data-lucide="calendar-check" aria-hidden="true"></i></div>
+                <h3>Bookings</h3>
+                <p>Customers book online. You approve, reschedule or cancel from a calendar view.</p>
+                <div class="chips"><span>09:00 Haircut</span><span>11:30 Colour</span><span>14:00 Trim</span></div>
+            </article>
+
+            <article class="feature f-pink">
+                <div class="feature-icon pink"><i data-lucide="users" aria-hidden="true"></i></div>
+                <h3>Customers</h3>
+                <p>Keep profiles, notes and booking history together, and find anyone with search.</p>
+            </article>
+
+            <article class="feature f-amber">
+                <div class="feature-icon amber"><i data-lucide="user-cog" aria-hidden="true"></i></div>
+                <h3>Staff</h3>
+                <p>Add employees, set working hours and decide who can see and change what.</p>
+            </article>
+
+            <article class="feature wide f-sky">
+                <div class="feature-icon sky"><i data-lucide="scissors" aria-hidden="true"></i></div>
+                <h3>Services</h3>
+                <p>List what you offer with a price, a duration and a category.</p>
+            </article>
+
+            <article class="feature wide solid-pink">
+                <div class="feature-icon green"><i data-lucide="bar-chart-3" aria-hidden="true"></i></div>
+                <h3>Reports</h3>
+                <p>See revenue, busy days and your most popular services at a glance.</p>
+            </article>
+
+            <article class="feature f-violet">
+                <div class="feature-icon violet"><i data-lucide="bell-ring" aria-hidden="true"></i></div>
+                <h3>Reminders</h3>
+                <p>Email confirmations and reminders go out automatically, so fewer people miss appointments.</p>
+            </article>
+        </div>
+    </div>
+</section>
+
+<!-- How it works -->
+<section class="home-section dark" id="how-it-works">
+    <div class="home-wrap">
+        <div class="home-head">
+            <h2>Up and running in three steps</h2>
+            <p>Setup takes minutes, not days.</p>
+        </div>
+
+        <ol class="how-list">
+            <li class="how-item">
+                <span class="how-num">1</span>
+                <h3>Set up your business</h3>
+                <p>Add your details, opening hours and the services you offer.</p>
+            </li>
+            <li class="how-item">
+                <span class="how-num">2</span>
+                <h3>Add your team</h3>
+                <p>Invite staff and set their hours so only free slots can be booked.</p>
+            </li>
+            <li class="how-item">
+                <span class="how-num">3</span>
+                <h3>Start taking bookings</h3>
+                <p>Share your booking link. Appointments appear on your dashboard.</p>
+            </li>
+        </ol>
+    </div>
+</section>
+
+<!-- Industries -->
+<section class="home-section" id="industries">
+    <div class="home-wrap">
+        <div class="home-head">
+            <h2>Made for people who book appointments</h2>
+            <p>If your day is a schedule of clients, FlowDesk fits.</p>
+        </div>
+
+        <ul class="industry-grid">
+            <li class="tile"><i data-lucide="sparkles" aria-hidden="true"></i>Salons</li>
+            <li class="tile"><i data-lucide="scissors" aria-hidden="true"></i>Barbers</li>
+            <li class="tile"><i data-lucide="car" aria-hidden="true"></i>Mechanics</li>
+            <li class="tile"><i data-lucide="graduation-cap" aria-hidden="true"></i>Tutors</li>
+            <li class="tile"><i data-lucide="camera" aria-hidden="true"></i>Photographers</li>
+            <li class="tile"><i data-lucide="spray-can" aria-hidden="true"></i>Cleaners</li>
+            <li class="tile"><i data-lucide="zap" aria-hidden="true"></i>Electricians</li>
+            <li class="tile"><i data-lucide="wrench" aria-hidden="true"></i>Plumbers</li>
+            <li class="tile"><i data-lucide="plus" aria-hidden="true"></i>And many more</li>
+        </ul>
+    </div>
+</section>
+
+<!-- Roadmap -->
+<section class="home-section alt" id="roadmap">
+    <div class="home-wrap">
+        <div class="home-head">
+            <h2>What's coming next</h2>
+            <p>FlowDesk is growing. These are on the way.</p>
+        </div>
+
+        <ul class="soon-list">
+            <li><i data-lucide="bot" aria-hidden="true"></i> AI business assistant</li>
+            <li><i data-lucide="message-circle" aria-hidden="true"></i> WhatsApp notifications</li>
+            <li><i data-lucide="credit-card" aria-hidden="true"></i> Online payments</li>
+            <li><i data-lucide="file-text" aria-hidden="true"></i> Invoicing</li>
+            <li><i data-lucide="package" aria-hidden="true"></i> Inventory</li>
+            <li><i data-lucide="smartphone" aria-hidden="true"></i> Mobile app</li>
+        </ul>
+    </div>
+</section>
+
+<!-- FAQ -->
+<section class="home-section" id="faq">
+    <div class="home-wrap narrow">
+        <div class="home-head">
+            <h2>Questions</h2>
+        </div>
+
+        <details class="faq">
+            <summary>Who is FlowDesk for?</summary>
+            <p>Any business that works by appointment, from a one-person barber to a team of cleaners.</p>
+        </details>
+        <details class="faq">
+            <summary>Do my customers need an account?</summary>
+            <p>Customers create a free account so they can book, reschedule and see their upcoming appointments.</p>
+        </details>
+        <details class="faq">
+            <summary>Can I add my staff?</summary>
+            <p>Yes. Add employees, set their working hours and control what each person can access.</p>
+        </details>
+        <details class="faq">
+            <summary>Is my data private?</summary>
+            <p>Each business only sees its own customers and bookings. Passwords are stored securely and never in plain text.</p>
+        </details>
+    </div>
+</section>
+
+<!-- Final call to action -->
+<section class="home-section">
+    <div class="home-wrap">
+        <div class="cta-band">
+            <h2>Ready to put your business in order?</h2>
+            <p>Create an account and set up your first service in a few minutes.</p>
+            <a href="pages/choose-account.html" class="btn btn-lg cta-btn">Create your account</a>
+        </div>
+    </div>
 </section>
 
 </main>
 
-<!-- ===================================================== -->
-<!-- Footer -->
-<!-- ===================================================== -->
-
 <footer>
-
     <div class="footer-left">
-
         <div class="logo">
-
-    <img
-        src="images/flowdesk-logo.png"
-        alt="FlowDesk Logo"
-        class="logo-image"
-    >
-
-    <span>FlowDesk</span>
-
-</div>
-
-        <p>
-
-            Making business management
-            simple, modern and enjoyable.
-
-        </p>
-
+            <img src="images/flowdesk-logo.png" alt="" class="logo-image">
+            <span>FlowDesk</span>
+        </div>
+        <p>Making business management simple, modern and enjoyable.</p>
     </div>
 
     <div class="footer-links">
-
         <a href="#">Privacy</a>
         <a href="#">Terms</a>
         <a href="#">Support</a>
         <a href="#">Contact</a>
-
     </div>
 
-    <div class="footer-right">
-
-        © 2026 FlowDesk. All rights reserved.
-
-    </div>
-
+    <div class="footer-right">&copy; 2026 FlowDesk. All rights reserved.</div>
 </footer>
 
-<!-- ===================================================== -->
-<!-- Lucide Icons -->
-<!-- ===================================================== -->
-
-<script src="https://unpkg.com/lucide@latest"></script>
-
+<script defer src="https://unpkg.com/lucide@0.469.0"></script>
 <script>
-    lucide.createIcons();
+    window.addEventListener('DOMContentLoaded', function () {
+        if (window.lucide) lucide.createIcons();
+    });
 </script>
-
-<!-- ===================================================== -->
-<!-- JavaScript -->
-<!-- ===================================================== -->
-
+<script>
+(function(){
+    var els=document.querySelectorAll('.home-head,.feature,.how-item,.tile,.faq,.cta-band,.stat,.soon-list li');
+    els.forEach(function(el){
+        el.setAttribute('data-reveal','');
+        el.style.setProperty('--i',Array.prototype.indexOf.call(el.parentNode.children,el));
+    });
+    if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('in')});return;}
+    var io=new IntersectionObserver(function(en){
+        en.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target);}});
+    },{threshold:.15});
+    els.forEach(function(e){io.observe(e)});
+})();
+</script>
 <script src="js/main.js"></script>
 
 </body>
-
 </html>

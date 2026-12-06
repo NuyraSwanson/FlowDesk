@@ -1,0 +1,106 @@
+/* ==========================================
+   BUSINESS REGISTRATION (load after home.css)
+========================================== */
+.business-registration{
+    position:relative; isolation:isolate; overflow:hidden;
+    padding:3.5rem 1.5rem 5rem; justify-content:flex-start; min-height:auto;
+    background:
+        radial-gradient(circle at 0 0,rgba(79,70,229,.12),transparent 40%),
+        radial-gradient(circle at 100% 100%,rgba(236,72,153,.12),transparent 40%),
+        var(--dots);
+}
+.registration-card{
+    background:#fff; border:0; border-radius:26px; padding:3rem;
+    box-shadow:0 25px 70px rgba(49,46,129,.16);
+    scroll-margin-top:100px; animation:regIn .8s cubic-bezier(.2,.8,.2,1) both;
+}
+.registration-card:hover{ transform:none; }
+@keyframes regIn{ from{ opacity:0; transform:translateY(30px); } }
+
+.small-heading{ text-transform:none; letter-spacing:0; }
+.registration-top h1{ font-size:clamp(1.8rem,3.5vw,2.4rem); letter-spacing:-.5px; }
+.step-counter{ background:#EEF2FF; color:#4338CA; padding:.4rem .9rem; border-radius:999px; font-size:.9rem; white-space:nowrap; }
+
+.progress-fill{ transition:width .5s cubic-bezier(.2,.8,.2,1); }
+.steps{ margin-bottom:2.25rem; }
+.progress-step.done{ opacity:1; }
+.progress-step.done span{ background:#16A34A; color:#fff; font-size:0; }
+.progress-step.done span::after{ content:"\2713"; font-size:1.2rem; }
+.progress-step.done p{ color:var(--heading); }
+
+.form-step.active{ animation:stepIn .45s cubic-bezier(.2,.8,.2,1) both; }
+@keyframes stepIn{ from{ opacity:0; transform:translateX(24px); } }
+
+.step-header{ margin-bottom:1.5rem; }
+.step-header h2{ font-size:1.7rem; }
+.section-title{ margin:2.25rem 0 1.25rem; font-size:1.15rem; }
+.step-header + .section-title{ margin-top:1.5rem; }
+
+.form-group input,.form-group select{ width:100%; }
+.form-group input[disabled]{ opacity:.5; }
+.optional{ font-weight:400; color:#6B7280; font-size:.9rem; }
+.hint{ margin-top:.4rem; color:#6B7280; font-size:.85rem; }
+.error-message{ color:#DC2626; }
+.checkbox.full-width{ margin:0; }
+.checkbox a,.join-text a{ color:var(--primary); font-weight:600; }
+.checkbox.terms{ margin:2.25rem 0 .25rem; }
+
+.form-alert{ margin-bottom:1.5rem; padding:.9rem 1.1rem; border-radius:12px; background:#FEF2F2; color:#B91C1C; border:1px solid #FECACA; font-weight:500; }
+.form-alert[hidden]{ display:none; }
+
+/* Logo */
+.logo-row{ display:flex; align-items:center; gap:1rem; }
+.logo-row input[type="file"]{ flex:1; height:auto; }
+#logoPreview{ width:64px; height:64px; object-fit:cover; border-radius:14px; border:1px solid var(--border); }
+#logoPreview[hidden]{ display:none; }
+
+/* Hours */
+.day-head,.day-row{ display:grid; grid-template-columns:160px 1fr 1fr; gap:1rem; align-items:center; }
+.day-head{ padding:0 1rem; font-size:.85rem; font-weight:600; color:#6B7280; }
+.business-hours{ margin-top:.5rem; gap:.6rem; }
+.day-toggle{ display:flex; align-items:center; gap:.7rem; font-weight:600; color:var(--heading); cursor:pointer; }
+.day-toggle input{ width:18px; height:18px; }
+.day-row input[type="time"]{ width:100%; }
+.day-row.closed{ opacity:.55; }
+.time-field small{ display:none; }
+
+/* Services */
+.service-list{ display:grid; gap:1rem; }
+.service-row{
+    display:grid; grid-template-columns:2fr 1fr 1fr auto; gap:1rem; align-items:end;
+    padding:1.25rem; border-radius:18px; background:#F8F9FF; border:1px solid #E5E7F5;
+    animation:stepIn .35s ease both;
+}
+.service-row .form-group input,.service-row .form-group select{ height:52px; }
+.remove-service{
+    width:52px; height:52px; border:0; border-radius:14px; cursor:pointer;
+    background:#FEE2E2; color:#B91C1C; display:flex; align-items:center; justify-content:center;
+}
+.remove-service:hover{ background:#FECACA; }
+.remove-service svg{ width:20px; height:20px; }
+.add-service-btn{ cursor:pointer; font:inherit; font-weight:600; margin-top:1rem; }
+
+/* Settings */
+.setting-item input{ flex-shrink:0; }
+
+/* Buttons */
+.registration-buttons{ margin-top:2.5rem; }
+.back-link{ background:none; border:0; cursor:pointer; font:inherit; font-weight:600; }
+#nextBtn{ border:0; cursor:pointer; font:inherit; font-weight:700; }
+#nextBtn:disabled{ opacity:.7; cursor:wait; }
+.back-link:focus-visible,#nextBtn:focus-visible,.remove-service:focus-visible{ outline:3px solid #4F46E5; outline-offset:3px; }
+
+@media (max-width:720px){
+    .registration-card{ padding:2rem 1.25rem; }
+    .registration-top{ flex-direction:column; gap:1rem; }
+    .form-grid{ grid-template-columns:1fr; }
+    .progress-step p{ display:none; }
+    .day-head{ display:none; }
+    .day-row{ grid-template-columns:1fr 1fr; }
+    .day-toggle{ grid-column:1 / -1; }
+    .time-field small{ display:block; font-size:.8rem; color:#6B7280; margin-bottom:.3rem; }
+    .service-row{ grid-template-columns:1fr 1fr; }
+    .service-row .form-group:first-child{ grid-column:1 / -1; }
+    .remove-service{ width:100%; grid-column:1 / -1; height:46px; }
+}
+@media (prefers-reduced-motion:reduce){ *{ animation:none !important; transition:none !important; } }

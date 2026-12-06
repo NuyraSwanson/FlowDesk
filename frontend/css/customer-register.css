@@ -1,0 +1,33 @@
+/* ==========================================
+   CUSTOMER REGISTRATION (load after login.css)
+========================================== */
+.auth-main{
+    background:
+        radial-gradient(circle at 0 100%,rgba(236,72,153,.14),transparent 45%),
+        var(--dots);
+}
+.auth-card{ max-width:520px; }
+
+/* Pink accent for customers */
+.auth-submit{ background:linear-gradient(135deg,#BE185D,#DB2777); margin-top:1.25rem; }
+.auth-submit:hover{ box-shadow:0 12px 25px rgba(190,24,93,.35); }
+.auth-switch a,.checkbox a{ color:#BE185D; font-weight:700; }
+.auth-switch.alt{ margin-top:.5rem; }
+
+.auth-side{
+    background:
+        var(--dots-light),
+        radial-gradient(circle at 85% 10%,rgba(245,158,11,.45),transparent 40%),
+        linear-gradient(135deg,#831843,#BE185D);
+}
+.side-inner > p,.side-card span{ color:#FBCFE8; }
+
+/* Form bits */
+.hint{ margin-top:.4rem; color:#6B7280; font-size:.85rem; }
+.optional{ font-weight:400; color:#6B7280; font-size:.9rem; }
+.auth-card .form-group{ margin-bottom:.9rem; }
+.auth-card .form-group input{ width:100%; }
+.auth-card .checkbox{ margin:.6rem 0; }
+.auth-card .checkbox label{ margin:0; font-weight:400; color:var(--text); }
+.auth-card .form-group.terms{ margin:1rem 0 0; }
+.auth-card .form-group.terms .checkbox{ margin:0; }
