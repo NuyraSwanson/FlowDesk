@@ -1,0 +1,54 @@
+/* ==========================================
+   Account recovery, contact and 404 pages
+   (load after home.css, login.css or pages.css)
+========================================== */
+.icon-badge{width:56px;height:56px;border-radius:16px;display:flex;align-items:center;justify-content:center;background:#EEF2FF;color:#4F46E5;margin-bottom:1.25rem}
+.icon-badge svg{width:28px;height:28px}
+.icon-badge.green{background:#DCFCE7;color:#15803D}
+.hint{margin-top:.4rem;color:#6B7280;font-size:.85rem}
+.optional{font-weight:400;color:#6B7280;font-size:.9rem}
+.auth-card .form-group{margin-bottom:.9rem}
+.auth-card .form-group input{width:100%}
+.auth-card .checkbox{margin:.6rem 0}
+.auth-card .checkbox label{margin:0;font-weight:400;color:var(--text)}
+.auth-submit{margin-top:1rem}
+.sent-tips{list-style:none;display:grid;gap:.65rem;margin:1.25rem 0 1.5rem;color:var(--text);font-size:.95rem}
+.sent-tips li{display:flex;gap:.6rem;line-height:1.5}
+.sent-tips svg{width:18px;height:18px;color:#4F46E5;flex-shrink:0;margin-top:2px}
+.link-btn{background:none;border:0;color:var(--primary);font:inherit;font-weight:600;cursor:pointer;padding:0}
+.link-btn:hover{text-decoration:underline}
+.link-btn:disabled{color:#9CA3AF;cursor:default;text-decoration:none}
+.sent-state[hidden]{display:none}
+
+/* Centered pages (check email, 404) */
+.center-page{position:relative;isolation:isolate;overflow:hidden;min-height:calc(100vh - 100px);display:flex;align-items:center;justify-content:center;padding:3rem 1.5rem;text-align:center;background:radial-gradient(circle at 0 100%,rgba(79,70,229,.12),transparent 45%),radial-gradient(circle at 100% 0,rgba(236,72,153,.12),transparent 40%),var(--dots)}
+.center-page .auth-card{text-align:center}
+.center-page .icon-badge{margin-inline:auto}
+.big-404{font-size:clamp(5.5rem,17vw,9.5rem);font-weight:800;letter-spacing:-4px;line-height:1;background:linear-gradient(135deg,#4F46E5,#EC4899);-webkit-background-clip:text;background-clip:text;color:transparent}
+.nf{max-width:560px}
+.nf h1{font-size:clamp(1.8rem,4vw,2.6rem);margin:.5rem 0 .8rem;color:var(--heading)}
+.nf p{color:var(--text);font-size:1.1rem;line-height:1.7}
+.nf .hero-actions{margin-top:1.75rem}
+.nf-links{display:flex;flex-wrap:wrap;gap:.6rem;justify-content:center;margin-top:1.75rem}
+.nf-links a{padding:.5rem 1rem;border-radius:999px;background:#fff;border:1px solid var(--border);font-weight:600;font-size:.92rem}
+.nf-links a:hover{border-color:var(--primary);color:var(--primary)}
+
+/* Contact */
+.contact-grid{display:grid;grid-template-columns:1.4fr 1fr;gap:1.5rem;align-items:start}
+.contact-card{background:#fff;border-radius:24px;padding:2.25rem;box-shadow:0 14px 40px rgba(49,46,129,.1)}
+.contact-card h2{font-size:1.5rem;margin-bottom:.4rem;color:var(--heading)}
+.contact-card>p{color:var(--text);margin-bottom:1.5rem}
+.contact-card .form-group{margin-bottom:1rem}
+.contact-card .form-group input,.contact-card .form-group select,.contact-card .form-group textarea{width:100%}
+.contact-card .auth-submit{max-width:260px}
+.contact-info{display:grid;gap:1rem}
+.info-card{display:flex;gap:1rem;background:#fff;border-radius:18px;padding:1.25rem;box-shadow:0 8px 24px rgba(49,46,129,.08)}
+.info-card .feature-icon{flex-shrink:0;width:46px;height:46px}
+.info-card b{display:block;margin-bottom:.2rem;color:var(--heading)}
+.info-card p{color:var(--text);line-height:1.55;font-size:.95rem}
+.info-card a{color:var(--primary);font-weight:600}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.form-alert{margin-bottom:1.25rem;padding:.9rem 1.1rem;border-radius:12px;background:#FEF2F2;color:#B91C1C;border:1px solid #FECACA;font-weight:500;font-size:.95rem}
+.form-alert[hidden]{display:none}
+.form-alert.success{background:#F0FDF4;color:#166534;border-color:#BBF7D0}
+@media (max-width:860px){.contact-grid{grid-template-columns:1fr}.contact-card{padding:1.5rem 1.25rem}}

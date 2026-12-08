@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FAQ | FlowDesk</title>
+    <meta name="description" content="Answers to common questions about FlowDesk.">
+    <link rel="icon" href="../images/flowdesk-logo.png">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="../css/variables.css">
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/home.css">
+    <link rel="stylesheet" href="../css/pages.css">
+    <link rel="stylesheet" href="../css/responsive.css">
+    <link rel="stylesheet" href="../css/animations.css">
+    <link rel="stylesheet" href="../css/navbar.css">
+    <script>document.documentElement.classList.add("js")</script>
+</head>
+
+<body>
+
+<header>
+    <nav class="navbar" aria-label="Main navigation">
+        <a href="../index.html" class="logo">
+            <img src="../images/flowdesk-logo.png" alt="" class="logo-image">
+            <span>FlowDesk</span>
+        </a>
+
+        <ul class="nav-links">
+            <li><a href="features.html">Features</a></li>
+            <li><a href="how-it-works.html">How it works</a></li>
+            <li><a href="../index.html#industries">Who it's for</a></li>
+            <li><a href="faq.html" aria-current="page">FAQ</a></li>
+        </ul>
+
+        <div class="nav-buttons">
+            <a href="login.html" class="btn btn-outline">Login</a>
+            <a href="choose-account.html" class="btn btn-primary">Join now</a>
+        </div>
+    </nav>
+</header>
+
+<main>
+<section class="page-hero">
+    <span class="hero-badge"><i data-lucide="circle-help" aria-hidden="true"></i> FAQ</span>
+    <h1>Questions? We have answers.</h1>
+    <p>Quick answers about bookings, your team, privacy and the AI assistant.</p>
+</section>
+
+<section class="home-section">
+    <div class="home-wrap">
+        <div class="faq-tools">
+            <input type="search" class="search" id="faqSearch" placeholder="Search the questions" aria-label="Search the questions">
+            <div class="faq-chips" role="group" aria-label="Filter by topic"><button type="button" class="faq-chip" data-cat="all" aria-pressed="true">All</button><button type="button" class="faq-chip" data-cat="general" aria-pressed="false">General</button><button type="button" class="faq-chip" data-cat="bookings" aria-pressed="false">Bookings</button><button type="button" class="faq-chip" data-cat="business" aria-pressed="false">For business owners</button><button type="button" class="faq-chip" data-cat="ai" aria-pressed="false">AI features</button><button type="button" class="faq-chip" data-cat="privacy" aria-pressed="false">Privacy and security</button></div>
+        </div>
+        <div class="faq-list">
+        <section class="faq-group"><h2>General</h2><details class="faq" data-cat="general"><summary>What is FlowDesk?</summary><p>A booking and business management platform for service businesses. You manage bookings, customers, staff, services and reports from one dashboard.</p></details><details class="faq" data-cat="general"><summary>Who is it for?</summary><p>Anyone who works by appointment, such as salons, barbers, mechanics, tutors, photographers, cleaners, electricians and plumbers.</p></details><details class="faq" data-cat="general"><summary>Is it free?</summary><p>FlowDesk is still in development and pricing has not been set. Create an account to explore it.</p></details><details class="faq" data-cat="general"><summary>Is there a mobile app?</summary><p>Not yet. The website works on phones, and a mobile app is on the roadmap.</p></details></section>
+        <section class="faq-group"><h2>Bookings</h2><details class="faq" data-cat="bookings"><summary>How do customers book?</summary><p>They create a free account, find your business, choose a service and pick a free time. They can also type what they want to the booking assistant.</p></details><details class="faq" data-cat="bookings"><summary>Do I have to approve every booking?</summary><p>No. You choose between confirming bookings automatically and approving each one yourself, and you can change it later.</p></details><details class="faq" data-cat="bookings"><summary>Can customers reschedule or cancel?</summary><p>Yes, from their dashboard. You set how much notice free cancellation needs.</p></details><details class="faq" data-cat="bookings"><summary>Will customers get reminders?</summary><p>Yes. FlowDesk sends a confirmation and a reminder by email. WhatsApp is planned.</p></details></section>
+        <section class="faq-group"><h2>For business owners</h2><details class="faq" data-cat="business"><summary>Can I add my staff?</summary><p>Yes. Add employees, set their working hours and control what each person can access.</p></details><details class="faq" data-cat="business"><summary>Can I use it for more than one location?</summary><p>Multiple locations are planned for a future version.</p></details><details class="faq" data-cat="business"><summary>Can I take payments online?</summary><p>Not yet. Online payments, invoicing and expense tracking are on the roadmap.</p></details></section>
+        <section class="faq-group"><h2>AI features</h2><details class="faq" data-cat="ai"><summary>What can the AI assistant do?</summary><p>It answers questions about your bookings and customers, handles disruptions such as a power cut or a sick team member, suggests services when you set up, and writes weekly insights.</p></details><details class="faq" data-cat="ai"><summary>Can the AI change my bookings on its own?</summary><p>No. It proposes changes and shows you exactly what will happen. Nothing is changed and no customer is contacted until you approve it.</p></details><details class="faq" data-cat="ai"><summary>Is the AI live yet?</summary><p>It is shown in the demo dashboard with sample data. Connecting it to a live AI is the next step.</p></details></section>
+        <section class="faq-group"><h2>Privacy and security</h2><details class="faq" data-cat="privacy"><summary>Can other businesses see my customers?</summary><p>No. Each business can only see its own data.</p></details><details class="faq" data-cat="privacy"><summary>How are passwords handled?</summary><p>Passwords are never stored in plain text.</p></details><details class="faq" data-cat="privacy"><summary>Does the AI see my customers' details?</summary><p>The assistant only works with your own business data. Our Privacy page will explain how that data is handled.</p></details></section>
+        <p class="faq-none" id="faqNone" hidden>No questions match your search. Try different words.</p>
+        </div>
+    </div>
+</section>
+
+<section class="home-section">
+    <div class="home-wrap">
+        <div class="cta-band">
+            <h2>Still have a question?</h2>
+            <p>Get in touch, or create an account and look around.</p>
+            <a href="contact.html" class="btn btn-lg cta-btn">Contact us</a>
+        </div>
+    </div>
+</section>
+</main>
+
+<div id="site-footer" data-root="../"></div>
+
+<script src="../js/layout.js"></script>
+<script defer src="https://unpkg.com/lucide@0.469.0"></script>
+<script>
+    window.addEventListener('DOMContentLoaded', function () { if (window.lucide) lucide.createIcons(); });
+</script>
+<script src="../js/reveal.js"></script>
+<script src="../js/faq.js"></script>
+</body>
+</html>

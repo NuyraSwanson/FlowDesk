@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My bookings | FlowDesk</title>
+    <link rel="icon" href="../images/flowdesk-logo.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/variables.css">
+    <link rel="stylesheet" href="../css/dashboard.css">
+</head>
+<body class="dash accent-pink">
+
+<aside class="sidebar" id="sidebar" aria-label="Dashboard menu">
+    <a href="../index.html" class="logo"><img src="../images/flowdesk-logo.png" alt=""><span>FlowDesk</span></a>
+
+    <nav class="side-nav">
+        <a href="#home" class="side-link" data-view="home"><i data-lucide="calendar-check"></i>My bookings</a>
+        <a href="#find" class="side-link" data-view="find"><i data-lucide="search"></i>Find businesses</a>
+        <a href="#book" class="side-link" data-view="book"><i data-lucide="sparkles"></i>Book with AI<span class="tag">AI</span></a>
+        <a href="#profile" class="side-link" data-view="profile"><i data-lucide="user-round"></i>Profile</a>
+    </nav>
+
+    <div class="side-foot">
+        <div class="side-user"><span class="avatar">TM</span><div><b>Thandi Mokoena</b><span>Customer account</span></div></div>
+        <a href="login.html" class="side-link"><i data-lucide="log-out"></i>Log out</a>
+    </div>
+</aside>
+<div class="scrim" id="scrim"></div>
+
+<div class="dash-main">
+    <header class="topbar">
+        <button class="icon-btn menu-btn" id="menuBtn" aria-label="Open menu"><i data-lucide="menu"></i></button>
+        <h1 id="pageTitle">My bookings</h1>
+        <button class="btn-ai" data-go="book"><i data-lucide="sparkles"></i><span>Book with AI</span></button>
+        <button class="icon-btn" aria-label="Notifications"><i data-lucide="bell"></i></button>
+        <span class="avatar" aria-hidden="true">TM</span>
+    </header>
+
+    <main>
+        <section class="view" id="view-home" hidden></section>
+        <section class="view" id="view-find" hidden></section>
+        <section class="view" id="view-book" hidden>
+            <div class="card chat" style="height:calc(100vh - 150px);min-height:520px">
+                <div class="demo-note"><i data-lucide="info"></i>Demo mode: replies are simulated and the availability shown is sample data.</div>
+                <div class="toolbar" style="padding:.9rem 1.25rem 0;margin:0">
+                    <label for="bkBiz" style="font-weight:600">Booking with</label>
+                    <select id="bkBiz" class="search" style="max-width:280px"></select>
+                </div>
+                <div class="chat-box" id="chatBox" aria-live="polite"></div>
+                <form class="chat-form" id="chatForm">
+                    <input type="text" id="chatInput" placeholder='Try "Haircut on Saturday morning"' autocomplete="off" aria-label="Tell the assistant what you want to book">
+                    <button class="dbtn pink"><i data-lucide="send"></i>Send</button>
+                </form>
+            </div>
+        </section>
+        <section class="view" id="view-profile" hidden></section>
+    </main>
+</div>
+
+<dialog id="dlg"></dialog>
+<div class="toast" id="toast" role="status"></div>
+
+<script defer src="https://unpkg.com/lucide@0.469.0"></script>
+<script>window.addEventListener('DOMContentLoaded', function () { if (window.lucide) lucide.createIcons(); });</script>
+<script src="../js/dashboard.js"></script>
+<script src="../js/ai-mock.js"></script>
+<script src="../js/customer-dashboard.js"></script>
+</body>
+</html>

@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Overview | FlowDesk</title>
+    <link rel="icon" href="../images/flowdesk-logo.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/variables.css">
+    <link rel="stylesheet" href="../css/dashboard.css">
+</head>
+<body class="dash">
+
+<aside class="sidebar" id="sidebar" aria-label="Dashboard menu">
+    <a href="../index.html" class="logo"><img src="../images/flowdesk-logo.png" alt=""><span>FlowDesk</span></a>
+
+    <nav class="side-nav">
+        <a href="#overview" class="side-link" data-view="overview"><i data-lucide="layout-dashboard"></i>Overview</a>
+        <a href="#assistant" class="side-link" data-view="assistant"><i data-lucide="sparkles"></i>AI Assistant<span class="tag">AI</span></a>
+        <a href="#calendar" class="side-link" data-view="calendar"><i data-lucide="calendar-days"></i>Calendar</a>
+        <a href="#bookings" class="side-link" data-view="bookings"><i data-lucide="calendar-check"></i>Bookings</a>
+        <a href="#customers" class="side-link" data-view="customers"><i data-lucide="users"></i>Customers</a>
+        <a href="#staff" class="side-link" data-view="staff"><i data-lucide="user-cog"></i>Staff</a>
+        <a href="#services" class="side-link" data-view="services"><i data-lucide="scissors"></i>Services</a>
+        <a href="#reports" class="side-link" data-view="reports"><i data-lucide="bar-chart-3"></i>Reports</a>
+        <a href="#settings" class="side-link" data-view="settings"><i data-lucide="settings"></i>Settings</a>
+    </nav>
+
+    <div class="side-foot">
+        <div class="side-user"><span class="avatar">SS</span><div><b>Sam Smith</b><span>Smith's Barbershop</span></div></div>
+        <a href="login.html" class="side-link"><i data-lucide="log-out"></i>Log out</a>
+    </div>
+</aside>
+<div class="scrim" id="scrim"></div>
+
+<div class="dash-main">
+    <header class="topbar">
+        <button class="icon-btn menu-btn" id="menuBtn" aria-label="Open menu"><i data-lucide="menu"></i></button>
+        <h1 id="pageTitle">Overview</h1>
+        <button class="btn-ai" data-go="assistant"><i data-lucide="sparkles"></i><span>Ask AI</span></button>
+        <button class="icon-btn" aria-label="Notifications"><i data-lucide="bell"></i></button>
+        <span class="avatar" aria-hidden="true">SS</span>
+    </header>
+
+    <main>
+        <section class="view" id="view-overview" hidden></section>
+        <section class="view" id="view-assistant" hidden>
+            <div class="chat-wrap">
+                <div class="card chat">
+                    <div class="demo-note"><i data-lucide="info"></i>Demo mode: answers are simulated from sample data. Nothing is sent to customers.</div>
+                    <div class="chat-box" id="chatBox" aria-live="polite"></div>
+                    <div class="chips" id="chatChips"></div>
+                    <form class="chat-form" id="chatForm">
+                        <input type="text" id="chatInput" placeholder="Ask about your business, or tell me what happened today..." autocomplete="off" aria-label="Message the assistant">
+                        <button class="dbtn primary"><i data-lucide="send"></i>Send</button>
+                    </form>
+                </div>
+                <div class="card side-info">
+                    <h2>What I can do</h2>
+                    <ul class="can-do">
+                        <li><i data-lucide="search"></i>Answer questions about bookings, customers and revenue</li>
+                        <li><i data-lucide="life-buoy"></i>Handle disruptions: find affected bookings and offer new times</li>
+                        <li><i data-lucide="calendar-clock"></i>Move a whole day's bookings</li>
+                        <li><i data-lucide="mail"></i>Draft messages to customers</li>
+                        <li><i data-lucide="shield-check"></i>Never changes anything until you approve it</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+        <section class="view" id="view-calendar" hidden></section>
+        <section class="view" id="view-bookings" hidden></section>
+        <section class="view" id="view-customers" hidden></section>
+        <section class="view" id="view-staff" hidden></section>
+        <section class="view" id="view-services" hidden></section>
+        <section class="view" id="view-reports" hidden></section>
+        <section class="view" id="view-settings" hidden></section>
+    </main>
+</div>
+
+<dialog id="dlg"></dialog>
+<div class="toast" id="toast" role="status"></div>
+
+<script defer src="https://unpkg.com/lucide@0.469.0"></script>
+<script>window.addEventListener('DOMContentLoaded', function () { if (window.lucide) lucide.createIcons(); });</script>
+<script src="../js/dashboard.js"></script>
+<script src="../js/ai-mock.js"></script>
+<script src="../js/business-dashboard.js"></script>
+</body>
+</html>

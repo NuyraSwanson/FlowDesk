@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Check your email | FlowDesk</title>
+    <meta name="description" content="Check your inbox for a link from FlowDesk.">
+    <link rel="icon" href="../images/flowdesk-logo.png">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="../css/variables.css">
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/home.css">
+    <link rel="stylesheet" href="../css/login.css">
+    <link rel="stylesheet" href="../css/recovery.css">
+    <link rel="stylesheet" href="../css/responsive.css">
+    <link rel="stylesheet" href="../css/animations.css">
+    <link rel="stylesheet" href="../css/navbar.css">
+</head>
+
+<body>
+
+<header>
+    <nav class="navbar" aria-label="Main navigation">
+        <a href="../index.html" class="logo">
+            <img src="../images/flowdesk-logo.png" alt="" class="logo-image">
+            <span>FlowDesk</span>
+        </a>
+
+        <ul class="nav-links">
+            <li><a href="features.html">Features</a></li>
+            <li><a href="how-it-works.html">How it works</a></li>
+            <li><a href="../index.html#industries">Who it's for</a></li>
+            <li><a href="faq.html">FAQ</a></li>
+        </ul>
+
+        <div class="nav-buttons">
+            <a href="login.html" class="btn btn-outline">Login</a>
+            <a href="choose-account.html" class="btn btn-primary">Join now</a>
+        </div>
+    </nav>
+</header>
+
+<main class="center-page">
+    <div class="shape shape1" aria-hidden="true"></div>
+    <div class="shape shape3" aria-hidden="true"></div>
+    <div class="auth-card">
+        <div class="icon-badge green"><i id="badgeIcon" data-lucide="mail-check" aria-hidden="true"></i></div>
+        <h1 id="title">Check your email</h1>
+        <p class="auth-sub"><span id="lead"></span><b id="addr"></b><span id="after"></span></p>
+        <ul class="sent-tips" style="text-align:left">
+            <li><i data-lucide="inbox" aria-hidden="true"></i>It can take a few minutes. Check your spam folder too.</li>
+            <li><i data-lucide="link" aria-hidden="true"></i>The link only works for a short time.</li>
+        </ul>
+        <p>Did not get it? <button type="button" class="link-btn" id="resend" disabled>Resend email</button></p>
+        <p class="hint" id="resendNote" role="status"></p>
+        <p class="auth-switch"><a id="backLink" href="#">Start again</a> · <a href="login.html">Back to log in</a></p>
+    </div>
+</main>
+
+<div id="site-footer" data-root="../"></div>
+
+<script src="../js/layout.js"></script>
+<script defer src="https://unpkg.com/lucide@0.469.0"></script>
+<script>
+    window.addEventListener('DOMContentLoaded', function () { if (window.lucide) lucide.createIcons(); });
+</script>
+<script src="../js/check-email.js"></script>
+</body>
+</html>
