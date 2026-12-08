@@ -1,0 +1,115 @@
+/* ==========================================
+   LEGAL PAGES: privacy.html and terms.html
+   Self-contained. Load after home.css, before responsive.css.
+========================================== */
+
+/* Title area */
+.legal-hero{
+    position:relative;isolation:isolate;overflow:hidden;text-align:center;
+    padding:4.5rem 1.5rem 2.5rem;
+    background:
+        radial-gradient(circle at 10% 0,rgba(79,70,229,.14),transparent 40%),
+        radial-gradient(circle at 90% 100%,rgba(236,72,153,.12),transparent 40%),
+        var(--dots,none);
+}
+.legal-hero h1{
+    font-size:clamp(2.1rem,4.5vw,3.2rem);
+    line-height:1.1;letter-spacing:-1px;
+    color:var(--heading,#1F2040);
+    margin-bottom:.9rem;
+}
+.legal-hero p{
+    max-width:600px;margin:0 auto;
+    font-size:1.1rem;line-height:1.7;
+    color:var(--text,#4B5563);
+}
+
+/* Layout: contents on the left, text on the right */
+.legal-wrap{
+    width:min(1100px,90%);
+    margin:0 auto;
+    padding:2.5rem 0 5rem;
+    display:grid;
+    grid-template-columns:230px 1fr;
+    gap:3rem;
+    align-items:start;
+}
+
+/* Contents list */
+.toc{
+    position:sticky;top:110px;
+    display:grid;gap:.2rem;
+    font-size:.92rem;
+}
+.toc b{margin-bottom:.5rem;color:var(--heading,#1F2040)}
+.toc a{
+    padding:.45rem .75rem;border-radius:8px;
+    color:var(--text,#4B5563);
+    text-decoration:none;
+    transition:background .2s,color .2s;
+}
+.toc a:hover{background:#EEF2FF;color:var(--primary,#4F46E5)}
+
+/* The text itself */
+.prose{
+    background:#fff;
+    border:1px solid #ECEEFB;
+    border-radius:24px;
+    padding:2.75rem;
+    box-shadow:0 14px 40px rgba(49,46,129,.08);
+}
+.prose h2{
+    font-size:1.35rem;
+    margin:2.4rem 0 .75rem;
+    color:var(--heading,#1F2040);
+    scroll-margin-top:110px;
+}
+.prose h2:first-of-type{margin-top:0}
+.prose p,
+.prose li{
+    color:var(--text,#4B5563);
+    line-height:1.8;
+}
+.prose p{margin-bottom:1rem}
+.prose ul{list-style:disc;margin:0 0 1rem 1.3rem}
+.prose li{margin-bottom:.45rem}
+.prose li::marker{color:var(--primary,#4F46E5)}
+.prose b{color:var(--heading,#1F2040)}
+.prose a{color:var(--primary,#4F46E5);font-weight:600}
+.prose a:hover{text-decoration:underline}
+
+/* Draft notice and fill-in-the-blank highlights */
+.notice{
+    display:flex;gap:.7rem;
+    padding:1rem 1.2rem;margin-bottom:2rem;
+    border-radius:14px;
+    background:#FEF3C7;color:#92400E;
+    font-size:.93rem;line-height:1.55;
+}
+.notice svg{width:20px;height:20px;flex-shrink:0;margin-top:2px}
+.ph{
+    background:#FEF3C7;color:#92400E;
+    padding:0 .3rem;border-radius:4px;
+    font-weight:600;
+}
+
+/* Keyboard focus */
+.toc a:focus-visible,
+.prose a:focus-visible{outline:3px solid #4F46E5;outline-offset:2px}
+
+/* Tablets and phones: contents become a row of links above the text */
+@media (max-width:860px){
+    .legal-wrap{grid-template-columns:1fr;gap:1.5rem;padding-top:1.5rem}
+    .toc{position:static;display:flex;flex-wrap:wrap;gap:.4rem}
+    .toc b{width:100%}
+    .toc a{background:#fff;border:1px solid #E5E7F5}
+    .prose{padding:1.75rem 1.25rem;border-radius:20px}
+}
+
+/* Printing: just the text */
+@media print{
+    header,footer,.toc,.legal-hero p,.notice{display:none !important}
+    .legal-hero{padding:0 0 1rem;background:none}
+    .legal-wrap{display:block;width:100%;padding:0}
+    .prose{border:0;box-shadow:none;padding:0}
+}
